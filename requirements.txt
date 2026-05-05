@@ -1,0 +1,6 @@
+streamlit
+sentence-transformers
+openai
+python-dotenv
+scikit-learn
+torch
